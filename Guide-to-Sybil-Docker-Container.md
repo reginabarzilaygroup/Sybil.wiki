@@ -1,5 +1,9 @@
 # Guide to Sybil Docker Container
 
+## Introduction
+
+This document provides instructions for running the Sybil model as a web service using a Docker container. The container is a self-contained environment that includes the model, server, and all dependencies. The container can be run on any system that supports Docker.
+
 ## System Requirements
 
 ### Hardware
