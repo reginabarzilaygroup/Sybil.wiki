@@ -30,7 +30,7 @@ docker run hello-world
 
 2. Download the Sybil container:
 ```bash
-docker pull mitjclinic/sybil:latest
+docker pull mitjclinic/sybil
 ```
 
 For a specific tag or version, at the tag name to the end. The above command is equivalent to: `docker pull mitjclinic/sybil:latest`  
