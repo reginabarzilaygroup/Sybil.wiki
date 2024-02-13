@@ -58,8 +58,7 @@ return predictions with the server’s response
 1. Download and extract example data
 
 ```bash
-curl -o sybil_example.zip -L \
-"https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=0"
+curl -o sybil_example.zip -L "https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=0"
 unzip -q sybil_example.zip
 ```
 
