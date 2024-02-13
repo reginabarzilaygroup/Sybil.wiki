@@ -14,6 +14,7 @@ This document provides instructions for running the Sybil model as a web service
 
 ### Software
 - [Docker](https://docs.docker.com/get-docker/)
+    - If running on Windows, see [here](https://docs.docker.com/desktop/install/windows-install/)
 - Linux (recommended)
 - Basic command line knowledge
 
@@ -29,7 +30,7 @@ docker run hello-world
 
 2. Download the Sybil container:
 ```bash
-docker pull mitjclinic/sybil
+docker pull mitjclinic/sybil:latest
 ```
 
 For a specific tag or version, at the tag name to the end. The above command is equivalent to: `docker pull mitjclinic/sybil:latest`  
@@ -55,11 +56,14 @@ return predictions with the server’s response
 ### Running Server/Model Instructions
 
 1. Download and extract example data
+
 ```bash
 curl -o sybil_example.zip -L \
 "https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=0"
 unzip -q sybil_example.zip
 ```
+
+
 
 2. Start the container.
 ```bash
@@ -161,3 +165,32 @@ Response Structure:
 - [Ark source code](https://github.com/reginabarzilaygroup/ark) (used to package Sybil as web service)
 - [Example data](https://www.dropbox.com/sh/addq480zyguxbbg/AACJRVsKDL0gpq-G9o3rfCBQa?dl=0)
 - [Docker](https://www.docker.com/)
+
+# Appendix
+
+Contents of `sybil_predict.sh`:
+
+```bash
+#!/bin/bash
+
+# Simple script for sending DICOM files to local web server for prediction
+# https://github.com/reginabarzilaygroup/ark
+# https://github.com/reginabarzilaygroup/Sybil
+
+DATA_DIR=${1:-"sybil_demo_data"}
+HOST=${2:-"localhost"}
+PORT=${3:-5000}
+
+files_paths=$(for file in $DATA_DIR/*.dcm; do
+    echo "-F 'dicom=@$file' "
+done)
+
+full_cmd="curl -vvv -F 'data={}' $files_paths http://${HOST}:${PORT}/dicom/files"
+
+echo "`date` Sending DICOM files for prediction"
+
+eval $full_cmd
+
+echo "`date` Finished"
+
+```
