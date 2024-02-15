@@ -30,7 +30,7 @@ tar -xf sybil_example.zip
 ./ark_predict.sh sybil_demo_data
 ```
 
-## Cite
+# Cite
 
 ```
 @article{mikhael2023sybil,
