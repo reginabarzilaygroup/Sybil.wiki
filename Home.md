@@ -11,6 +11,8 @@ Each of these scripts accepts a directory, host, and port as input. The script t
 
 # Prediction using published container
 
+A pre-built container is available on Docker Hub at https://hub.docker.com/r/mitjclinic/sybil.
+
 ```bash
 # Run published container
 docker run --rm -d -p 5000:5000 mitjclinic/sybil:latest
