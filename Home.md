@@ -27,8 +27,19 @@ curl -L -o sybil_example.zip "https://www.dropbox.com/scl/fi/covbvo6f547kak4em3c
 tar -xf sybil_example.zip
 
 # Submit images for prediction
+# Mac/Linx
 ./ark_predict.sh sybil_demo_data
+
+# For windows, use this command instead
+# .\ark_predict.ps1 sybil_demo_data
+
 ```
+
+# Video Tutorial
+
+Short video tutorials are also available:
+[Using Sybil in Docker Container (Video Tutorials).zip](https://github.com/reginabarzilaygroup/Sybil/files/14300220/Using.Sybil.in.Docker.Container.Video.Tutorials.zip)
+
 
 # Cite
 
