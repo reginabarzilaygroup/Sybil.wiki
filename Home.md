@@ -9,7 +9,7 @@ Each of these scripts accepts a directory, host, and port as input. The script t
 
 [Sybil example data](https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=0)
 
-# End-to-End example using published container
+# Prediction using published container
 
 ```bash
 # Run published container
