@@ -1,6 +1,6 @@
 This repository contains the source code for Sybil, a neural network used for lung cancer prediction based on low-dose computed tomography (LDCT) scans.
 
-For general usage, we recommend using the public Docker container which has been packaged with [Ark](https://github.com/reginabarzilaygroup/ark/wiki). See the [Ark wiki](https://github.com/reginabarzilaygroup/ark/wiki) for more complete documentation.
+For general usage, we recommend using the public Docker container which has been packaged with [Ark](https://github.com/reginabarzilaygroup/ark). See the [Ark wiki](https://github.com/reginabarzilaygroup/ark/wiki) for more complete documentation.
 
 Example scripts for bash, batch, and powershell:
 [ark_predict.zip](https://github.com/reginabarzilaygroup/ark/files/14299465/ark_predict.zip)
