@@ -12,6 +12,8 @@ Example scripts for bash, batch, and powershell:
 
 A pre-built container is available on Docker Hub at https://hub.docker.com/r/mitjclinic/sybil.
 
+The following commands are an example of how to download and run the container, as well as submit images for prediction.
+
 ```bash
 # Run published container
 docker run --rm -d -p 5000:5000 mitjclinic/sybil:latest
