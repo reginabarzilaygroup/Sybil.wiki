@@ -14,6 +14,10 @@ A pre-built container is available on Docker Hub at https://hub.docker.com/r/mit
 
 The following commands are an example of how to download and run the container, as well as submit images for prediction.
 
+## Mac or Linux
+
+From a terminal: 
+
 ```bash
 # Run published container
 docker run --rm -d -p 5000:5000 mitjclinic/sybil:latest
@@ -33,10 +37,65 @@ tar -xf sybil_example.zip
 # Mac/Linx
 ./ark_predict.sh sybil_demo_data
 
-# For windows, use this command instead
-# .\ark_predict.ps1 sybil_demo_data
-
 ```
+
+## Windows
+
+Open PowerShell in administrative mode, and enter:
+```shell
+Set-ExecutionPolicy RemoteSigned
+```
+When prompted, confirm with "Y". The rest of the commands do not need a window with administrative access.
+
+```shell
+# Run published container in the background
+docker run --rm -d -p 5000:5000 mitjclinic/sybil:latest
+
+# Check that container is running, and get version
+curl.exe http://localhost:5000/info
+
+# Download and unzip zip file with scripts
+curl.exe -L -o ark_predict.zip "https://github.com/reginabarzilaygroup/ark/files/14299465/ark_predict.zip"
+tar -xf ark_predict.zip
+
+# Download example data
+curl.exe -L -o sybil_demo_data.zip "https://www.dropbox.com/scl/fi/covbvo6f547kak4em3cjd/sybil_example.zip?rlkey=7a13nhlc9uwga9x7pmtk1cf1c&dl=1"
+tar -xf sybil_demo_data.zip
+
+# Submit images for prediction
+.\ark_predict.ps1 sybil_demo_data
+```
+
+## Expected Response
+
+Processing can take 2-10 minutes depending on the hardware.
+
+```json
+{
+  "data": {
+    "predictions": [
+      [
+        [
+          0.021628819563619374,
+          0.03857256315036462,
+          0.07191945816622261,
+          0.07926975188037134,
+          0.09584583525781108,
+          0.13568094038444453
+        ]
+      ],
+      null
+    ]
+  },
+  "message": null,
+  "metadata": null,
+  "runtime": "169.00s",
+  "statusCode": 200
+}
+```
+
+
+The numbers under "prediction" are listed in order for year 1, year 2, ... through year 6. These represent the estimated cumulative probability of the patient contracting lung cancer within the time frame. That is, the probabilities are cumulative.
 
 # Video Tutorial
 
