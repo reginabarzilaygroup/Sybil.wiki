@@ -1,6 +1,6 @@
 # Hardware
 - 15GB available storage space
-- 8GB RAM
+- 16GB RAM
 - Modern CPU
 - GPU (optional but recommended for faster inference speed)
 
