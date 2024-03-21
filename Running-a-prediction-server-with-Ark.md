@@ -15,7 +15,7 @@ conda activate sybil
 
 # Preparation and Installation
 
-## Install Sybil:
+## Install Sybil
 
 ```bash
 # As of this writing, v1.2.0 is the latest tag.
@@ -28,7 +28,7 @@ pip install --no-cache-dir --disable-pip-version-check \
 python -c "from sybil import Sybil; model = Sybil('sybil_ensemble')"
 ```
 
-## Install ark:
+## Install ark
 ```bash
 # Install ark
 git clone https://github.com/reginabarzilaygroup/ark
@@ -48,7 +48,7 @@ This can't be used for prediction but it will verify the software has been insta
 curl http://localhost:5000/info
 ```
 
-# Launch the ark server with Sybil:
+# Launch the Sybil prediction server
 
 ```bash
 python main.py --config api/configs/sybil.json
