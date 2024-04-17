@@ -33,14 +33,14 @@ python -c "from sybil import Sybil; model = Sybil('sybil_ensemble')"
 # Install ark
 git clone https://github.com/reginabarzilaygroup/ark
 cd ark
-# As of this writing, v0.3.0 is the latest tag.
-git checkout v0.3.0
+# As of this writing, v0.4.0 is the latest tag.
+git checkout v0.4.0
 pip install -r requirements.txt
 ```
 
 To launch the ark server with no backing model:
 ```bash
-python main.py --config api/configs/empty.json
+python main.py
 ```
 
 This can't be used for prediction but it will verify the software has been installed. One can check that it's running with:
@@ -51,7 +51,11 @@ curl http://localhost:5000/info
 # Launch the Sybil prediction server
 
 ```bash
-python main.py --config api/configs/sybil.json
+# Option 1: Serve with Flask (suitable for testing)
+ARK_CONFIG=api/configs/sybil.json python main.py
+
+# Option 2: Serve with gunicorn (better for a production environment)
+# ARK_CONFIG=api/configs/sybil.json gunicorn --threads 4 --bind 0.0.0.0:5000 --timeout 0 --access-logfile - "main:create_app()"
 ```
 
 Now the server is running on the machine. For sample data and a test prediction, we follow the same steps as in the [docker-based instructions](https://github.com/reginabarzilaygroup/Sybil/wiki#mac-or-linux):
