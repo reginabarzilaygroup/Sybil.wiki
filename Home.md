@@ -14,7 +14,11 @@ A pre-built container is available on Docker Hub at https://hub.docker.com/r/mit
 
 The following commands are an example of how to download and run the container, as well as submit images for prediction.
 
-## Mac or Linux
+## Graphical User Interface
+
+The Docker container can be launched using Docker Desktop, and we have a simple web site one can use to upload images. The [Ark Wiki](https://github.com/reginabarzilaygroup/ark/wiki/Making-Predictions#graphical-user-interface) has an example using Mirai, the only difference for Sybil is that the container name is `mitjclinic/sybil`
+
+## Linux (or Mac OS) Command Line
 
 From a terminal: 
 
@@ -39,7 +43,7 @@ tar -xf sybil_example.zip
 
 ```
 
-## Windows
+## Windows Command Line
 
 Open PowerShell in administrative mode, and enter:
 ```shell
