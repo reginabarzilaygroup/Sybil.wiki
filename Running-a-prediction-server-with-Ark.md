@@ -19,8 +19,9 @@ conda activate sybil
 
 ```bash
 # As of this writing, v1.2.0 is the latest tag.
+# See https://github.com/reginabarzilaygroup/Sybil/tags for the latest tags
 pip install --no-cache-dir --disable-pip-version-check \
-    --find-links https://download.pytorch.org/whl/cu113/torch_stable.html git+https://github.com/reginabarzilaygroup/Sybil.git@v1.2.0
+    --find-links https://download.pytorch.org/whl/cu117/torch_stable.html git+https://github.com/reginabarzilaygroup/Sybil.git@v1.2.1
 # Optionally download the Sybil repository
 # git clone https://github.com/reginabarzilaygroup/Sybil
 
@@ -33,8 +34,9 @@ python -c "from sybil import Sybil; model = Sybil('sybil_ensemble')"
 # Install ark
 git clone https://github.com/reginabarzilaygroup/ark
 cd ark
-# As of this writing, v0.4.0 is the latest tag.
-git checkout v0.4.0
+# As of this writing, v0.5.1 is the latest tag.
+# See https://github.com/reginabarzilaygroup/ark/tags for the latest tags
+git checkout v0.5.1
 pip install -r requirements.txt
 ```
 
