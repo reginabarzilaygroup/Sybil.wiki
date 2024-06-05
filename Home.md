@@ -134,6 +134,12 @@ tar -xf sybil_example.zip
 sybil-predict sybil_demo_data
 ```
 
+# Training Data
+
+The Sybil model was trained using the National Lung Screening Trial (NLST) dataset:
+
+National Lung Screening Trial Research Team. (2013). Data from the National Lung Screening Trial (NLST) [Data set]. The Cancer Imaging Archive. https://doi.org/10.7937/TCIA.HMQ8-J677
+
 
 # Cite
 
