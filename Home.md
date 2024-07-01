@@ -116,11 +116,11 @@ Since version v1.3.0, Sybil contains a standalone command line interface. It is 
 
 ```shell
 
-# Install sybil-predict CLI tool. Replace v1.3.0 with latest version, if desired
-pipx install "git+https://github.com/reginabarzilaygroup/Sybil.git@v1.3.0"
+# Install sybil-predict CLI tool. Replace v1.4.0 with later version as appropriate
+pip install "git+https://github.com/reginabarzilaygroup/Sybil.git@v1.4.0"
 
 sybil-predict --version
-# Should print "1.3.0"
+# Should print "1.4.0"
 
 # Display usage information
 sybil-predict --help
