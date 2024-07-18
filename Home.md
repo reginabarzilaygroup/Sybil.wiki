@@ -18,7 +18,7 @@ The following commands are an example of how to download and run the container, 
 
 ## Graphical User Interface
 
-The Docker container can be launched using Docker Desktop, and we have a simple web site one can use to upload images. The [Ark Wiki](https://github.com/reginabarzilaygroup/ark/wiki/Making-Predictions#graphical-user-interface) has an example using Mirai, the only difference for Sybil is that the container name is `mitjclinic/sybil`
+The Docker container can be launched using [Docker Desktop](https://www.docker.com/products/docker-desktop/), and we have a simple web site one can use to upload images. The [Ark Wiki](https://github.com/reginabarzilaygroup/ark/wiki/Making-Predictions#graphical-user-interface) has an example using Mirai, the only difference for Sybil is that the container name is `mitjclinic/sybil`.
 
 ## Command line usage of container
 
@@ -110,7 +110,14 @@ The numbers under "prediction" are listed in order for year 1, year 2, ... throu
 # Video Tutorial
 
 Short video tutorials are also available:
+
+Command line usage:
 [Using Sybil in Docker Container (Video Tutorials).zip](https://github.com/reginabarzilaygroup/Sybil/files/14300220/Using.Sybil.in.Docker.Container.Video.Tutorials.zip)
+
+GUI usage:
+
+The tutorial on the [Ark wiki](https://github.com/reginabarzilaygroup/ark/wiki/Making-Predictions#graphical-user-interface) is designed for Mirai; the process for Sybil is almost identical. The only difference for Sybil is that the container name is `mitjclinic/sybil`.
+
 
 # Standalone Command-Line Usage
 
