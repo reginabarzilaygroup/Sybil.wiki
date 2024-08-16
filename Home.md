@@ -30,7 +30,7 @@ From a terminal:
 
 ```bash
 # Run published container
-docker run --rm -d -p 5000:5000 mitjclinic/sybil:latest
+docker run --rm -d -p 5000:5000 --name sybil mitjclinic/sybil:latest
 
 # Check container is running, get version
 curl http://localhost:5000/info
@@ -59,7 +59,7 @@ When prompted, confirm with "Y". The rest of the commands do not need a window w
 
 ```shell
 # Run published container in the background
-docker run --rm -d -p 5000:5000 mitjclinic/sybil:latest
+docker run --rm -d -p 5000:5000 --name sybil mitjclinic/sybil:latest
 
 # Check that container is running, and get version
 curl.exe http://localhost:5000/info
